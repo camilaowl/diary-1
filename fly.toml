@@ -12,7 +12,7 @@ processes = []
 [env]
   PHX_HOST = "pchpsky-diary.fly.dev"
   PORT = "8080"
-  ERL_AFLAGS = "-proto_dist inet6_tcp"
+  ERL_AFLAGS = "-proto_dist inet6_tcp -kernel inet_dist_listen_min 9100 inet_dist_listen_max 9105"
   ECTO_IPV6 = "true"
   # Memory optimization for Erlang VM
   ERL_MAX_PORTS = "2048"
